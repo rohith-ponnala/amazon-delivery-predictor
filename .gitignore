@@ -1,0 +1,14 @@
+_pycache__/
+*.pyc
+venv/
+.env/
+data/*.csv
+!data/README.md
+models/*.joblib
+*.pkl
+*.zip
+mlruns/
+.DS_Store
+.idea/
+.vscode/
+.streamlit/
